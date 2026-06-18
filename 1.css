@@ -1,0 +1,149 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    margin:0;
+    background-color: #000;
+    color:#fff;
+    overflow: hidden;
+}
+.main{
+  display: flex;
+  height: 100vh;
+}
+.sidebar{
+    background-color:#000;
+    width:340px;
+    border-radius: 1rem;
+}
+.main-content{
+    background-color:#232323;
+    flex:1;
+    border-radius: 1rem;
+    overflow: auto;
+}
+.music-player{
+    background-color:black;
+    position: fixed;
+    bottom: 0;
+    width:100%;
+    height: 72px;
+}
+
+a{
+    text-decoration: none;
+    color:#fff;
+    border-radius: 1rem;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.nav{
+    background-color: #232323;
+    border-radius: 1rem;
+    margin:10px;
+   height: 18%;
+  
+}
+i{
+    font-size: 25px;
+    margin:10px;
+    color:rgb(232, 223, 223)
+}
+.library{
+    margin:10px;
+    background-color:#232323 ;
+    border-radius: 1rem;
+    font-size: 17px;
+    font-weight: 700;
+    height:40%;
+}
+#a{
+    margin-left:100px;
+    font-size: 30px;
+     opacity: 2.5rem;
+}
+#b{
+    font-size:30px;
+}
+#c{
+    font-size: 17px;
+}
+.contanier{
+    margin:10px;
+    background: color #232323;;
+    border-radius: 1rem;
+}
+.btn{
+   margin:40px;
+    width:100px;
+    height: 30px;
+    border-radius: 1rem;
+    background-color: white;
+    color: black;
+    font-weight: 5px; 
+}
+.text{
+    height: 20%;
+    background-color: #232323;
+    border-radius: 1rem;
+    margin: 10px;
+}
+.b{
+ margin:25px;
+
+    width:120px;
+    height: 30px;
+    border-radius: 1rem;
+    background-color: white;
+    color: black;
+    font-weight: 5px; 
+}
+.badge{
+    border: none;
+    border-radius: 2rem;
+    padding:0.2rem 1rem;
+    background-color:black;
+    color: white;
+    font-weight: 700;
+    height: 5%;
+    margin-left:60rem;
+   margin-top: 20px;
+    
+}
+#i{
+    margin-left:1000px;
+}
+.badge1{
+    border: none;
+    border-radius: 2rem;
+    padding:0.2rem 1rem;
+    background-color:white;
+    color: black;
+    font-weight: 700;
+    height: 5%;
+    margin-left:60rem;
+   margin-top: 20px;
+   display: inline-block;
+    
+}
+.container{
+    width:200px;
+    height: 200px;
+}
+.card-img-top{
+    width: 178px;
+    height: 190px;
+     border-radius: 10px;
+}
+.card{
+    background-color: black;
+    color: white;
+    border: 4px solid black;
+     box-shadow: 2px 2px 5px black;
+     border-radius: 10px;
+     margin:10px;
+}
+.card:hover{
+   background-color: white;
+   color: black;
+   box-shadow: 2px 2px 30px black;
+}
